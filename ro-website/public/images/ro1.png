@@ -1,0 +1,9 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#f0f9ff"/>
+  <rect x="50" y="50" width="200" height="100" fill="#3b82f6" stroke="#1e40af" stroke-width="2" rx="10"/>
+  <text x="150" y="110" text-anchor="middle" fill="white" font-family="Arial" font-size="16" font-weight="bold">RO Purifier</text>
+  <text x="150" y="130" text-anchor="middle" fill="white" font-family="Arial" font-size="12">AquaFresh RO</text>
+  <text x="150" y="170" text-anchor="middle" fill="#1e40af" font-family="Arial" font-size="14" font-weight="bold">₹7,999</text>
+</svg>
+
+

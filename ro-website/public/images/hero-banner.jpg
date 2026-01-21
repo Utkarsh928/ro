@@ -1,0 +1,18 @@
+<svg width="1200" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#grad1)"/>
+  <circle cx="200" cy="150" r="80" fill="white" fill-opacity="0.1"/>
+  <circle cx="1000" cy="450" r="120" fill="white" fill-opacity="0.1"/>
+  <circle cx="600" cy="100" r="60" fill="white" fill-opacity="0.1"/>
+  <circle cx="800" cy="500" r="90" fill="white" fill-opacity="0.1"/>
+  <text x="600" y="250" text-anchor="middle" fill="white" font-family="Arial" font-size="48" font-weight="bold">Pure &amp; Safe RO Water Solutions</text>
+  <text x="600" y="300" text-anchor="middle" fill="white" font-family="Arial" font-size="24" fill-opacity="0.9">High-quality RO purifiers and professional services</text>
+  <text x="600" y="330" text-anchor="middle" fill="white" font-family="Arial" font-size="24" fill-opacity="0.9">for your home &amp; office</text>
+</svg>
+
+

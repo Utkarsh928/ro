@@ -1,0 +1,6 @@
+# Simple WhatsApp Configuration
+# Replace with your actual WhatsApp number
+
+ADMIN_WHATSAPP=+919876543210
+
+
